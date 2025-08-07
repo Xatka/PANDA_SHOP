@@ -1,0 +1,64 @@
+.root {
+  background: #fca7a7; /* Розовый фон для навигационной панели */
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  max-width: 100%;
+  margin: auto;
+  z-index: 1;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Тень для панели */
+}
+
+.container {
+  padding: 0 130px;
+}
+
+.inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 30px; /* Увеличиваем размер шрифта для логотипа */
+  font-weight: bold;
+  text-decoration: none;
+  color: #d15a77; /* Розовый цвет для логотипа */
+  transition: color 0.3s ease;
+}
+
+.logo:hover {
+  color: #770a2e; /* Цвет логотипа меняется на более яркий при наведении */
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+}
+
+button {
+  background-color: #d61e1e; /* Розовый цвет фона кнопок по умолчанию */
+  padding: 10px 20px;
+  font-size: 1rem;
+  color: #000; /* Черный цвет текста в кнопках */
+  border: none; /* Без обводки */
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+button:hover {
+  background-color: #850639; /* При наведении цвет кнопки становится темнее */
+  transform: scale(1.05); /* Легкое увеличение кнопки при наведении */
+}
+
+button:disabled {
+  background-color: #f72d2d; /* Более светлый розовый для заблокированных кнопок */
+  color: #000; /* Черный цвет текста для заблокированных кнопок */
+  cursor: not-allowed;
+}
+
+
+a button {
+  text-decoration: none;
+}

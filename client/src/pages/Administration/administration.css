@@ -1,0 +1,162 @@
+/* Основной контейнер */
+.content-admin {
+  padding: 20px;
+  background-color: #ceddf3; /* Светло-серый фон */
+  color: #333;
+  max-width: 1200px;
+  margin: 40px auto;
+  border-radius: 10px; /* Закругленные углы */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Тень для блока */
+}
+
+/* Контейнер кнопки добавления */
+.controls {
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+/* Кнопка добавления детали */
+.add-detail-button {
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  background-color: #007bff; /* Синий фон */
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Лёгкая тень */
+}
+
+.add-detail-button:hover {
+  background-color: #0056b3; /* Более темный синий при наведении */
+  transform: scale(1.05); /* Легкое увеличение */
+}
+
+/* Список деталей */
+.details-list-admin {
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* Отступы между элементами */
+}
+
+/* Элемент списка деталей */
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Легкая тень */
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.detail-row:hover {
+  transform: translateY(-3px); /* Лёгкий эффект подъёма при наведении */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1); /* Увеличенная тень */
+}
+
+/* Название и цена деталей */
+.detail-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+.detail-price {
+  font-size: 16px;
+  font-weight: 500;
+  color: #555;
+}
+
+/* Блок с кнопками действий */
+.detail-actions {
+  display: flex;
+  gap: 10px; /* Расстояние между кнопками */
+}
+
+/* Общий стиль кнопок действий */
+.delete-button, .edit-button {
+  padding: 10px 15px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Лёгкая тень */
+}
+
+/* Кнопка удаления */
+.delete-button {
+  background-color: #dc3545; /* Красный цвет */
+}
+
+.delete-button:hover {
+  background-color: #a71d2a; /* Более тёмный красный при наведении */
+  transform: scale(1.05);
+}
+
+/* Кнопка изменения */
+.edit-button {
+  background-color: #28a745; /* Зелёный цвет */
+}
+
+.edit-button:hover {
+  background-color: #1c7c31; /* Более тёмный зелёный при наведении */
+  transform: scale(1.05);
+}
+
+/* Формы */
+form {
+  padding: 20px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+form label {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+  display: block;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  font-size: 14px;
+  border: 5px solid #f34444;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  transition: border-color 0.3s ease;
+}
+
+form input:focus, form textarea:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+form button {
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  background-color: #007bff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.1s ease, transform 0.9s ease;
+}
+
+form button:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}

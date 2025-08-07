@@ -1,0 +1,58 @@
+/* galery.css */
+
+/* Общие стили для страницы */
+.info-page {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: #f0f0f0;
+}
+
+/* Стили для блока с изображениями */
+.image-gallery {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.image-gallery h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.image-card img {
+  width: 100%;
+  height: 200px;  /* Фиксированная высота картинок */
+  border-radius: 10px;
+  object-fit: cover; /* Сохраняем пропорции, заполняем контейнер */
+}
+
+/* Стили для блока с цитатой */
+.quote {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.quote h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.quote p {
+  font-size: 18px;
+  margin: 5px 0;
+  font-style: italic;
+}
+
+.quote strong {
+  font-weight: bold;
+}

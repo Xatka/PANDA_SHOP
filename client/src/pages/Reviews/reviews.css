@@ -1,0 +1,119 @@
+/* Общие стили */
+.container-comments {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #f7f7f7;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Стили для блока с отзывами */
+.comments-block {
+    margin-bottom: 30px;
+}
+
+.comments-block h3 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.comment {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.comment:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.comment-header {
+    font-weight: bold;
+    font-size: 18px;
+    color: #2c3e50;
+}
+
+.comment-text {
+    font-size: 16px;
+    margin: 10px 0;
+    color: #7f8c8d;
+}
+
+.comment p {
+    font-size: 14px;
+    color: #bdc3c7;
+}
+
+/* Стили для формы добавления отзыва */
+form {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+}
+
+h2.title {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.field {
+    margin-bottom: 20px;
+}
+
+label {
+    font-size: 16px;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.input {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid #ecf0f1;
+    border-radius: 6px;
+    background-color: #ecf0f1;
+    transition: all 0.3s ease;
+}
+
+.input:focus {
+    border-color: #3498db;
+    background-color: #fff;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.5);
+    outline: none;
+}
+
+.errorText {
+    font-size: 14px;
+    color: #e74c3c;
+    margin-top: 5px;
+}
+
+/* Стили для кнопки - без эффекта для фокуса или ховера */
+button {
+  
+    padding: 12px;
+    font-size: 18px;
+    background-color: #3498db;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: none; /* Убираем эффект на кнопке */
+}
+
+button:disabled {
+    background-color: #bdc3c7;
+    cursor: not-allowed;
+}
